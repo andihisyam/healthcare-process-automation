@@ -1,0 +1,21 @@
+{
+    "rule_mapping": {
+        
+        "I": {
+            "1": ["cek_operasi", "cek_ekg"],
+            "default": ["cek_ekg"]
+        },
+        "R": {
+            "1": ["cek_ekg", "cek_operasi"],
+            "default": ["cek_ekg"]
+        },
+        "Z": {
+            "1": ["cek_ekg", "cek_operasi"],
+            "default": ["cek_ekg"]
+        }
+    },
+    "fallback_mapping": {
+        "1": ["cek_operasi"],
+        "default": []
+    }
+}

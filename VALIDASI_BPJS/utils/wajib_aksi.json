@@ -1,0 +1,18 @@
+{
+    "full": {
+        "I-4": ["cek_ekg"], 
+        "R-4": ["cek_ekg"], 
+        "Z-4": ["cek_ekg"]
+    },
+    "prefix": {
+        "C": ["cek_pa"], 
+        "I": ["cek_ekg"], 
+        "R": ["cek_ekg"], 
+        "Z": ["cek_ekg"], 
+        "J": ["cek_pa"] 
+    },
+    "suffix": {
+        "1": ["cek_operasi"], 
+        "4": ["cek_pa"] 
+    }
+}
