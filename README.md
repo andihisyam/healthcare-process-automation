@@ -1,14 +1,27 @@
-# Internship Project: RSUD Dr. (H.C.) Ir. Soekarno – Bangka Belitung
+﻿# Healthcare Process Automation
 
-This folder contains projects developed during my internship at RSUD Dr. (H.C.) Ir. Soekarno – Bangka Belitung.  
-The main focus is on building tools and workflows to support claim verification and medical staff assignment (DPJP).  
+This repository contains automation and validation projects developed during my internship at **RSUD Dr. (H.C.) Ir. Soekarno, Bangka Belitung**. The work focused on improving administrative efficiency, reducing manual checking effort, and supporting more reliable healthcare-related operational workflows.
 
-## Sub-Projects
-- [DPJP](/RSUD_Babel/DPJP)  
-  Tools and analysis related to determining and validating *Dokter Penanggung Jawab Pelayanan* (DPJP).
+## Project Overview
 
-- [BPJS Claim Verification](/RSUD_Babel/Verifikasi_Klaim_BPJS)  
-  Automation and validation system for BPJS claim verification.  
+The main scope of this project includes:
 
----
-The goal of these projects is to streamline hospital processes, reduce errors, and provide efficient solutions for healthcare data management.
+- **DPJP validation and assignment support**  
+  Tools and workflow support for determining and validating *Dokter Penanggung Jawab Pelayanan* (DPJP).
+
+- **BPJS claim verification support**  
+  Automation and validation processes for BPJS claim-related administrative checks.
+
+## Objectives
+
+This project was designed to:
+
+- streamline hospital administrative workflows
+- reduce repetitive manual checking
+- improve data validation accuracy
+- support more structured reporting and operational review
+- provide practical automation for healthcare-related data processes
+
+## Impact
+
+The overall goal of these projects was to improve hospital process efficiency, reduce the risk of administrative errors, and support more reliable healthcare data management workflows.
